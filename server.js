@@ -60,9 +60,5 @@ app.listen(PORT, () => {
 
 
 
-// # mongodb+srv://frans:123@cluster0.jtmsi5u.mongodb.net/?appName=Cluster0
-// # @mongodb+srv://frans:<db_password>@cluster0.jtmsi5u.mongodb.net/?appName=Cluster0
-// # Teste final git
-
 // MONGODB_URI=mongodb+srv://frans:123@cluster0.jtmsi5u.mongodb.net/gestao-produtos?retryWrites=true&w=majority
 // PORT=3000
